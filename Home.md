@@ -4,8 +4,11 @@ This pack is a progressive pack that takes you through surviving on earth... 30 
 
 Credits : 
  Hosting Services : Haxon Modded Gaming / Porkchops Modded Minecraft
+
  Developer : SlimeVampire (twitch.tv/slimevampire)
+
  Developer : R_3_K (twitch.tv/R_3_K)
+
  Artist / JR Dev : Tandj (twitch.tv/TandJ_21)
 
 
